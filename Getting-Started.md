@@ -59,4 +59,5 @@ The `Train(...)` function, as the name suggestions, trains to your network objec
 ##That's it.
 
 Once `Train(...)` runs, the network trains itself.
-For an example of a trained network check the file `sampleNN.json`.
+
+See the file `sampleNN.json` to see an already trained network.

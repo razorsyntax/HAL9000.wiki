@@ -1,4 +1,4 @@
-#Setting up your neural network
+##Setting up your neural network
 
 The neural network is represented by a dynamic JSON object.
 
@@ -42,7 +42,7 @@ Valid values are: "logsig", "tanh", "linear", "satlin", "arctan", "gaussian"
 Your neural network is ready to train.
 
 
-#Training your Network
+##Training your Network
 
 The `Train(...)` function, as the name suggestions, trains to your network object.
 

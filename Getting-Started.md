@@ -8,7 +8,7 @@ The way to think about creating your network is in parts from the top down.
     * Add hidden layers
     * Add neurons
     * Set your expected target array
-    * Initialize network with initial the inputs
+    * Initialize your network with the initial inputs
 
 **Create your Network Object**:
 

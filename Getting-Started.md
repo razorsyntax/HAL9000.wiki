@@ -58,6 +58,6 @@ The `Train(...)` function, as the name suggestions, trains to your network objec
 
 ##That's it.
 
-Once `Train(...)` runs, the network trains itself.
+Once `Train(...)` runs, the network trains itself and the network object is updated.
 
 See the file `sampleNN.json` to see an already trained network.

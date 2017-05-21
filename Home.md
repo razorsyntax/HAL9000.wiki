@@ -1,4 +1,4 @@
-###Welcome to the HAL9000.js wiki!
+### Welcome to the HAL9000.js wiki!
 
 Ease of use is the fundamental concept behind this library.
 

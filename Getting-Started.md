@@ -42,7 +42,7 @@ Valid values are: "logsig", "tanh", "linear", "satlin", "arctan", "gaussian"
 Your neural network is ready to train.
 
 
-##Training your Network
+## Training your Network
 
 The `Train(...)` function, as the name suggestions, trains to your network object.
 
@@ -56,7 +56,7 @@ The `Train(...)` function, as the name suggestions, trains to your network objec
     * Number of Train Cycles: int
     * Enable Error Calculations: bool
 
-##That's it.
+## That's it.
 
 Once `Train(...)` runs, the network trains itself and the network object is updated.
 

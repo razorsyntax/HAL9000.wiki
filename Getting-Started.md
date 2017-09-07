@@ -1,4 +1,4 @@
-##Setting up your neural network
+## Setting up your neural network
 
 The neural network is represented by a dynamic JSON object.
 
